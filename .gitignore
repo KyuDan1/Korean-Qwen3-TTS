@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.env.*
+!.env.example
+.cache/
+.pytest_cache/
+build/
+dist/
+data/
+outputs/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.wav
+*.mp3
+*.flac
+
+# Public demo audio is intentionally versioned for GitHub Pages.
+!docs/audio/
+!docs/audio/**/*.wav

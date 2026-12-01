@@ -1,0 +1,439 @@
+{
+  "format_version": 1,
+  "all_uploads_verified": true,
+  "verification": "All file sizes verified. Model/tokenizer SHA-256 matched Hub LFS metadata; config/tokenizer/model-card Git blob hashes matched remote metadata.",
+  "models": [
+    {
+      "speaker": "minjoon",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minjoon",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "d402380c2d5a1a9eef2d19f1f08743a196929ec1",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "31b3ace6185ed0df01ab5c8dbed6bb6a7721b02573e44524af9b4c46a5398d7f"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "byungchul",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-byungchul",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "987f7c64dcdaf4af6542d8e3e2144bb6b84cfd3b",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "df99231db2d2e0a7beb3d010161f8614b13c2f41c99cf580a8a39005e258f220"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.404296875,
+        "elapsed_seconds": 33.4,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "dohyun",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-dohyun",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "8009becee6ffcb9651d1e54ad671c668ce1c203e",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "7717da000d2b507a0c5cb5228205ccb9302d6757046431f779b34d7ee08229fc"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.11962890625,
+        "elapsed_seconds": 27.7,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "hajun",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-hajun",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "a99d85e9f45b67fde945cb65197f217b00cce255",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "763815b2322c1fcafd01f6f6f9d2ee5852f9ce6035bb99c2c7adc11458761428"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.859375,
+        "elapsed_seconds": 26.5,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "hayoon",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-hayoon",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "4808773e32080fd99ed7d0860ce877aa0f5ae8a4",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "f593896c3bbea86a8c448eee4cc7e35d9fa4da73fc44627d7e44f752865304c5"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.58984375,
+        "elapsed_seconds": 26.6,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "jian",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-jian",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "6df66cb3c902fc95461b2dfcabcfe7494e0385b5",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "63eb8b75c00da32cc8ee89fcf4121bc698f9f2d8e1990e20b6a80b77c3618af1"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.408203125,
+        "elapsed_seconds": 37.6,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "jungwoo",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-jungwoo",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "f5462aec0a9373b0c4ae499e905ed5965c1543a3",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "22d06623c54948f634cb3b7dae9ebc1d52c246beda22dd14e689455b0f37e4ae"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.224609375,
+        "elapsed_seconds": 31.8,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "junseo",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-junseo",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "b562be5ba2f92094add019f0d753fc70d05b5fb0",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "4cb662f60eb6ed22c05ad8d2e71a1d6e5d6efd72bf28ae56ac4605e7635d1539"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.85546875,
+        "elapsed_seconds": 27.0,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "mansu",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-mansu",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "b1f1138b177bf9b205226b86713c4de1317b3178",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "18521c6c0a53161a6c9fff2ab60ef424bcd86a7bf16022f2ae9f9219eb5f4f6e"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.138671875,
+        "elapsed_seconds": 28.2,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "minji",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minji",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "934451d8b21121afb04e3df066d92e0623210ee8",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "4fdccad76fb468175c4ee5a244109b4144dd2a7a9acd987af16921c2ae4d02e7"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.287109375,
+        "elapsed_seconds": 25.3,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "huggingface"
+      }
+    },
+    {
+      "speaker": "seoa",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-seoa",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "cbd23adaa3641a390800c6111915dfa90ba437d3",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "88c7029bdc8091d652707bde40ff3f7253944db64f6a49d587150377af26763e"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.73046875,
+        "elapsed_seconds": 29.9,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "seoyeon",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-seoyeon",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "1226fed27e410753ce59d1cc3ae56b6f5b53ac15",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "1e05bd3bc5ba648d3038f860ca8a3efe26708bf08f2579a17d766b957cf4a6cc"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.22265625,
+        "elapsed_seconds": 29.9,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "siwoo",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-siwoo",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "703ebf9d77ae0d09e0e886969d03c81af3d21a19",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "3687191f525d4e9e74a2649a15f96b3b6ee2d98ceb1a5fa714fd5e79f4434bed"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.005096435546875,
+        "elapsed_seconds": 28.8,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "sunja",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-sunja",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "8711c5980dc5ae9cbdd907267ebf6a799a2ffe79",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "9bdd0c37af67b40d7097b01d719d49bf431fb823cc02f0355c89173f6d5f9d7d"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.298828125,
+        "elapsed_seconds": 26.7,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "youngsoon",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-youngsoon",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "c5accb24e0c9586acda32d8b631ba5eee654d6e4",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "4dfb33f2b8fc30c4844cafbcf5fe59271f68f28b5ddd6bfb45db284a7d476060"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.46484375,
+        "elapsed_seconds": 27.4,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    },
+    {
+      "speaker": "seungyeon",
+      "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-seungyeon",
+      "model_type": "custom_voice",
+      "sample_rate": 24000,
+      "revision": "c632e6ae529f915bef09d0ffee8f1654563d5775",
+      "weights": {
+        "model.safetensors": {
+          "size": 3833402520,
+          "sha256": "a9ba4ad437f76867304be40e95963921760dbd35e14384a96daa350f6fb6c5e3"
+        },
+        "speech_tokenizer/model.safetensors": {
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        }
+      },
+      "inference_smoke_test": {
+        "passed": true,
+        "sample_rate": 24000,
+        "seconds": 0.56,
+        "peak": 0.5703125,
+        "elapsed_seconds": 25.7,
+        "max_new_tokens": 8,
+        "text": "\uc548\ub155\ud558\uc138\uc694.",
+        "load_source": "local"
+      }
+    }
+  ],
+  "all_inference_smoke_tests_passed": true,
+  "inference_test_scope": "8-token generation cap checks execution and finite nonempty 24 kHz audio, not pronunciation or synthesis quality."
+}

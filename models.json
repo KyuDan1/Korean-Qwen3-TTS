@@ -1,0 +1,98 @@
+[
+  {
+    "speaker": "minjoon",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minjoon",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "byungchul",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-byungchul",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "dohyun",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-dohyun",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "hajun",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-hajun",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "hayoon",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-hayoon",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "jian",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-jian",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "jungwoo",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-jungwoo",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "junseo",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-junseo",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "mansu",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-mansu",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "minji",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minji",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "seoa",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-seoa",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "seoyeon",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-seoyeon",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "siwoo",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-siwoo",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "sunja",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-sunja",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "youngsoon",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-youngsoon",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  },
+  {
+    "speaker": "seungyeon",
+    "repo_id": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-seungyeon",
+    "model_type": "custom_voice",
+    "sample_rate": 24000
+  }
+]

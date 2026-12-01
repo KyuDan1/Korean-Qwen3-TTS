@@ -1,0 +1,89 @@
+[
+  {
+    "id": "date-money",
+    "title": "날짜 · 시간 · 금액",
+    "text": "2026년 8월 13일 오후 3시 30분, 결제 금액은 12만 4,500원입니다.",
+    "highlights": [
+      "2026년 8월 13일",
+      "3시 30분",
+      "12만 4,500원"
+    ],
+    "speaker": "minji",
+    "model": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minji",
+    "audio": "audio/numbers/date-money.wav",
+    "duration": 6.72,
+    "sample_rate": 24000
+  },
+  {
+    "id": "percent-digital",
+    "title": "퍼센트 · 디지털 단위",
+    "text": "배터리는 85%이며, 파일 크기는 2.4기가바이트, 다운로드 속도는 초당 120메가비트입니다.",
+    "highlights": [
+      "85%",
+      "2.4기가바이트",
+      "120메가비트"
+    ],
+    "speaker": "minji",
+    "model": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minji",
+    "audio": "audio/numbers/percent-digital.wav",
+    "duration": 8.32,
+    "sample_rate": 24000
+  },
+  {
+    "id": "decimal-units",
+    "title": "소수 · 온도 · 거리",
+    "text": "오늘 기온은 27.5도이고, 이동 거리는 3.2킬로미터, 무게는 750그램입니다.",
+    "highlights": [
+      "27.5도",
+      "3.2킬로미터",
+      "750그램"
+    ],
+    "speaker": "minji",
+    "model": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minji",
+    "audio": "audio/numbers/decimal-units.wav",
+    "duration": 6.72,
+    "sample_rate": 24000
+  },
+  {
+    "id": "minjoon-date-money",
+    "title": "날짜 · 시간 · 금액",
+    "text": "2026년 8월 13일 오후 3시 30분, 결제 금액은 12만 4,500원입니다.",
+    "highlights": [
+      "2026년 8월 13일",
+      "3시 30분",
+      "12만 4,500원"
+    ],
+    "speaker": "minjoon",
+    "model": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minjoon",
+    "audio": "audio/numbers/minjoon-date-money.wav",
+    "provenance": "Existing public Minjoon numeric examples"
+  },
+  {
+    "id": "minjoon-percent-digital",
+    "title": "퍼센트 · 디지털 단위",
+    "text": "배터리는 85퍼센트이며, 파일 크기는 2.4기가바이트, 다운로드 속도는 초당 120메가비트입니다.",
+    "highlights": [
+      "85퍼센트",
+      "2.4기가바이트",
+      "120메가비트"
+    ],
+    "speaker": "minjoon",
+    "model": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minjoon",
+    "audio": "audio/numbers/minjoon-percent-digital.wav",
+    "provenance": "Existing public Minjoon numeric examples"
+  },
+  {
+    "id": "minjoon-decimal-units",
+    "title": "소수 · 온도 · 거리",
+    "text": "오늘 기온은 27.5도이고, 이동 거리는 3.2킬로미터, 무게는 750그램입니다.",
+    "highlights": [
+      "27.5도",
+      "3.2킬로미터",
+      "750그램"
+    ],
+    "speaker": "minjoon",
+    "model": "Kyudan/Qwen3-TTS-12Hz-1.7B-Korean-minjoon",
+    "audio": "audio/numbers/minjoon-decimal-units.wav",
+    "provenance": "Existing public Minjoon numeric examples"
+  }
+]

@@ -1,0 +1,2 @@
+{"audio":"../data/utt0001.wav","text":"안녕하세요. 오늘도 좋은 하루 보내세요.","ref_audio":"../data/reference.wav"}
+{"audio":"../data/utt0002.wav","text":"이 문장은 한국어 음성 학습을 위한 예시입니다.","ref_audio":"../data/reference.wav"}
