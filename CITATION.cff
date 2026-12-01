@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  If you use Korean Qwen3-TTS in your work, please cite this repository
+  using the metadata below. See UPSTREAM.md for attribution to Qwen3-TTS.
+type: software
+title: "Korean Qwen3-TTS"
+authors:
+  - family-names: "Jung"
+    given-names: "Kyudan"
+    alias: "KyuDan1"
+repository-code: "https://github.com/KyuDan1/Korean-Qwen3-TTS"
+url: "https://github.com/KyuDan1/Korean-Qwen3-TTS"
+license: Apache-2.0
+abstract: >-
+  Korean single-speaker Qwen3-TTS fine-tuned checkpoints with inference
+  code and an adapted training recipe. Built on the upstream Qwen3-TTS
+  runtime; see UPSTREAM.md for the original code attribution.
+keywords:
+  - text-to-speech
+  - Korean
+  - Qwen3-TTS
+  - speech synthesis
