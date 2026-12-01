@@ -167,9 +167,18 @@ python -m finetuning.sft_12hz \
 
 ## 라이선스
 
-코드는 [Apache-2.0](LICENSE)입니다. 원본 Qwen 코드의 저작권 표시를 유지했습니다.
-모델 카드는 각 체크포인트의 기존 Apache-2.0 선언을 유지합니다.
-이는 비공개 학습 데이터에 대한 접근권이나 별도의 데이터 라이선스를 부여하지 않습니다.
+**자체 코드와 한국어 파인튜닝 모델은 비상업적 용도로만 사용할 수 있습니다.**
+
+- Kyudan Jung (KAIST AI)의 자체 코드·문서·수정분: [PolyForm Noncommercial 1.0.0](LICENSE).
+- 한국어 파인튜닝 모델의 자체 기여분: [CC BY-NC 4.0](MODEL_LICENSE.md).
+- 원본 Qwen 코드와 모델 구성요소: 기존 라이선스를 유지합니다. [원본 및 변경 사항](UPSTREAM.md), [Apache-2.0](LICENSES/Apache-2.0.txt).
+- 기존에 Apache-2.0 등으로 배포된 사본에 이미 부여된 권한은 소급 취소되지 않습니다.
+- 비공개 학습 데이터나 제3자 음성·상표에 대한 권한을 부여하지 않습니다.
+
+Original project contributions are licensed under PolyForm Noncommercial 1.0.0;
+Korean fine-tuned model contributions are CC BY-NC 4.0. Commercial use of these
+contributions is not permitted under these licenses. Upstream licenses and rights
+already granted for earlier copies remain unchanged.
 
 ## English
 
