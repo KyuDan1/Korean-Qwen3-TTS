@@ -7,6 +7,7 @@ title: "Korean Qwen3-TTS"
 authors:
   - family-names: "Jung"
     given-names: "Kyudan"
+    affiliation: "KAIST AI"
     alias: "KyuDan1"
 repository-code: "https://github.com/KyuDan1/Korean-Qwen3-TTS"
 url: "https://github.com/KyuDan1/Korean-Qwen3-TTS"
